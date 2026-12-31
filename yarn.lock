@@ -11702,8 +11702,9 @@ typescript@3.4.5, typescript@^3.4.5:
   resolved "https://registry.yarnpkg.com/typescript/-/typescript-3.4.5.tgz#2d2618d10bb566572b8d7aad5180d84257d70a99"
 
 ua-parser-js@^0.7.18:
-  version "0.7.19"
-  resolved "https://registry.yarnpkg.com/ua-parser-js/-/ua-parser-js-0.7.19.tgz#94151be4c0a7fb1d001af7022fdaca4642659e4b"
+  version "0.7.42"
+  resolved "https://registry.yarnpkg.com/ua-parser-js/-/ua-parser-js-0.7.42.tgz#aa06d8c132b2b31ccc4a6b093f9bf7ba3603ff57"
+  integrity sha512-ul+kFKZWeI3tW5+h4OQdzAOtNh8U8da1AHgoh4BC7u0vPm8dA5RRm1+Wk6Rz0jLXme7E5xgYkJNtOQWj5+szrg==
 
 uglify-js@3.4.x:
   version "3.4.10"
